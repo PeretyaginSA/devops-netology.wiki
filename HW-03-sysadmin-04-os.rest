@@ -58,5 +58,4 @@ node_disk_written_bytes_total
 3. Выполнино
 
 
-
-![image](https://user-images.githubusercontent.com/106968319/178813123-da8727cc-a744-4f3d-8e77-b9bce0ce8a7a.png)
+![image](https://user-images.githubusercontent.com/106968319/178813200-18420c57-2928-41f0-a577-90b5d1f4a5f5.png)
