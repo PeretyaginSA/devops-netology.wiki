@@ -17,6 +17,7 @@ WantedBy=multi-user.target
 и перезагрузил systemctl restart node_exporter
 
 vagrant@vagrant:~$ systemctl status node_exporter.service
+
 ● node_exporter.service - node_exporter
      Loaded: loaded (/lib/systemd/system/node_exporter.service; enabled; vendor preset: enabled)
      Active: active (running) since Wed 2022-07-13 11:39:30 UTC; 3s ago
@@ -56,5 +57,5 @@ node_disk_written_bytes_total
 
 3. Выполнино
 
-![image](https://user-images.githubusercontent.com/106968319/178811689-c344bbaa-ce72-4e32-b60d-518d26bbe53e.png)
+![image](https://user-images.githubusercontent.com/106968319/178812535-04785531-7661-4e61-8aff-19139141b019.png)
 
