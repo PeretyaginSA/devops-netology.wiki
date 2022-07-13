@@ -54,4 +54,7 @@ node_disk_io_time_seconds_total
 node_disk_read_bytes_total
 node_disk_written_bytes_total
 
-3. 
+3. Выполнино
+
+![image](https://user-images.githubusercontent.com/106968319/178811689-c344bbaa-ce72-4e32-b60d-518d26bbe53e.png)
+
